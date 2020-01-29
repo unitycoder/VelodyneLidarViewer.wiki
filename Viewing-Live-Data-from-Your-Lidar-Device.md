@@ -1,5 +1,5 @@
 # Setup
-- Follow connection instructions from the device manual (use LAN cable between PC <> device, WIFI/router connections will cause too many UDP packet drops)
+- Follow connection instructions from the lidar device manual (use LAN cable between PC <> device, WIFI/router connections will cause too many UDP packet drops)
 
 # Viewer Settings
 - Disable [ ] Load At Start
