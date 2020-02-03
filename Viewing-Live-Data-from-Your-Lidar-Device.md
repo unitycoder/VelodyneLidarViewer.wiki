@@ -1,6 +1,7 @@
 # Setup
 - Follow connection instructions from the Lidar device manual
 - Use LAN cable between PC <> device, WIFI/router connections will cause too many UDP packet drops
+- Copy Device Angular Correction file from your device into StreamingAssets/ folder (and name it based on the model type: VLP32c.xml, VLP16.xml)
 
 # Viewer Settings
 - Disable [ ] Load At Start (to not load any local file for viewing)
@@ -9,3 +10,7 @@
     - If you have NOT enabled [ ] Use Mesh Rendering, use "Velodyne_DX11_Uber.mat"
     - If you have enabled [x] Use Mesh Rendering, use "Velodyne_Mesh_Uber.mat"
 - Hit play in Unity (and start your lidar device)
+
+### Extras
+- You can download sample Angular Correction device files from here: [UltraPuck/VLP32c](https://velodynelidar.com/wp-content/uploads/2019/08/VLP-32c.zip), [Puck/VLP16](https://velodynelidar.com/wp-content/uploads/2019/08/VLP-16.zip) 
+<br>*Note: Unzip and rename the XML files to be: VLP32c.xml, and VLP16.xml
