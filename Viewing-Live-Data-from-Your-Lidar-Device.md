@@ -5,6 +5,7 @@
 
 # Viewer Settings
 - Disable [ ] Load At Start (to not load any local file for viewing)
+- Enable [x] AutoLoad Config On Detection (loads angular correction XML file when device type is detected)
 - Enable [x] Use Live Streaming (to open UDP listener)
 - Make sure you have correct cloud material assigned:
     - If you have NOT enabled [ ] Use Mesh Rendering, use "Velodyne_DX11_Uber.mat"
