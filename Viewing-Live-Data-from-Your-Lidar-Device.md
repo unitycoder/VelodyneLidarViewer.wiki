@@ -13,5 +13,7 @@
 - Hit play in Unity (and start your lidar device)
 
 ### Extras
-- You can download sample Angular Correction device files from here: [UltraPuck/VLP32c](https://velodynelidar.com/wp-content/uploads/2019/08/VLP-32c.zip), [Puck/VLP16](https://velodynelidar.com/wp-content/uploads/2019/08/VLP-16.zip) 
+- You can download sample Angular Correction device files from here:<br>
+[UltraPuck/VLP32c](https://velodynelidar.com/wp-content/uploads/2019/08/VLP-32c.zip)<br>
+[Puck/VLP16](https://velodynelidar.com/wp-content/uploads/2019/08/VLP-16.zip) 
 <br>*Note: Unzip and rename the XML files to be: VLP32c.xml, and VLP16.xml
