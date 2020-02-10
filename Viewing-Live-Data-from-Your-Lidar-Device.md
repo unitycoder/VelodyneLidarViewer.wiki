@@ -17,3 +17,6 @@
 [UltraPuck/VLP32c](https://velodynelidar.com/wp-content/uploads/2019/08/VLP-32c.zip)<br>
 [Puck/VLP16](https://velodynelidar.com/wp-content/uploads/2019/08/VLP-16.zip) 
 <br>*Note: Unzip and rename the XML files to be: VLP32c.xml, and VLP16.xml
+
+### Notes
+- You can record live data using this plugin, its i'd recommend recording with the [device app](https://www.paraview.org/veloview/) (to keep all metadata).
