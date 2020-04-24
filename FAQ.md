@@ -1,2 +1,2 @@
 ### Does this support new iPad Lidar?
-- No, and won't be supported.
+- No, and it won't be supported.
