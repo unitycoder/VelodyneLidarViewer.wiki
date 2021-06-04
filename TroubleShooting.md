@@ -15,3 +15,8 @@ Use more recent recording for the supported devices.
 Those are erroneous or early hitting points from device.<br>
 In viewer: Set filter by distance to 1 (or larger value, until nearby points are filtered)<br>
 Or, in Velodyne_DX11_Uber or Velodyne_Mesh_Uber-material, enable DistanceFilter, and set distance value (to remove points within range).
+
+### Error: Unknown model (33) - unable to parse
+
+Your file is deprecated old format (probably really old file from 2014/2015 or so)
+Use files from the actual device, it has new format, compared to those old files.
