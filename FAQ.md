@@ -1,3 +1,6 @@
+### HDRP Support?
+Check https://github.com/unitycoder/VelodyneLidarViewer/issues/5
+
 ### Velodyne site sample files do not work?
 - These files are from 2014/2015, they are older file format version https://velodynelidar.com/downloads/ (if you need to view these samples files, should use their own viewer, it probably supports that old deprecated format)
 - All the new files recorded with current hardware should work fine
