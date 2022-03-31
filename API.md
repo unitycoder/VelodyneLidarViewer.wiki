@@ -25,6 +25,12 @@ see also FeedCustomData.cs for example on how to draw your own point data using 
 ### public string GetLastRecordedFilePath()
 - returns "recordfile" string, its time stamped filename, ("yyyy-MM-dd_HH-mm-ss_" + detectedModelID + ".pcap"), inside streaming assets
 
+### public bool VeloToggleLaser(int index)
+- Hides single laser output (by offsetting it out from screen), calling this again removes offset for that index
+
+### public bool VeloLaserOffset(int index, Vector3 offset)
+- Manually set offset for single laser output (for example could move it 10 meters higher), if you call this again, it overwrites existing offset (so setting it 0 resets it)
+
 ## EVENTS
 
 ### public event OnLoadComplete OnLoadingComplete
