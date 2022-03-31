@@ -24,3 +24,6 @@ see also FeedCustomData.cs for example on how to draw your own point data using 
 
 ### public string GetLastRecordedFilePath()
 - returns "recordfile" string, its time stamped filename, ("yyyy-MM-dd_HH-mm-ss_" + detectedModelID + ".pcap"), inside streaming assets
+
+## EVENTS
+- public event OnLoadComplete OnLoadingComplete, invokes when loading (of pcap file is completed, not for streaming data), returns filename
