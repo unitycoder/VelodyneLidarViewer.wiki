@@ -10,3 +10,4 @@
 
 ### Points are not visible/rendering?
 - If using HDRP: Custom pass must be enabled on Camera
+- If they are visible in scene, but not in Game View and its HDRP : Custom pass must be enabled on Camera
