@@ -13,3 +13,5 @@ Version 1.2 and later includes HDRP examples
 ### Warning message: "Missing types referenced from component CustomPassVolume on game object Main Camera:"
 - Select Main Camera, Scroll down inspector, Press + for Custom Passes list, select "CustomPassHDRPVelo", and Disable custom pass from "[ ] Enabled"
 
+### Setup Manually (mainly before v1.2)
+- https://github.com/unitycoder/VelodyneLidarViewer/issues/5
