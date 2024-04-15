@@ -3,6 +3,9 @@
 - Use LAN cable between PC <> device, WIFI/router connections will cause too many UDP packet drops
 - Copy Device Angular Correction file from your device into StreamingAssets/ folder (and name it based on the model type: VLP32c.xml, VLP16.xml)
 
+# Connection issues
+- Try disabling Windows firewall to test if it works then (if yes, then you need to allow connections for Unity editor in firewall settings)
+
 # Viewer Settings
 - Disable [ ] Load At Start (to not load any local file for viewing)
 - Enable [x] AutoLoad Config On Detection (loads angular correction XML file when device type is detected)
