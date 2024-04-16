@@ -6,4 +6,4 @@ Tips for using Velodyne Viewer with VR
 - If you use DX11 rendering and SinglePass, assign "Velodyne_DX11_Uber (VR SinglePass)" as Cloud Material
 
 ### VR+URP
-- If [x] Mesh Rendering is enabled, use MultiPass rendering
+- If [x] Mesh Rendering is enabled, use MultiPass rendering OR singlepass with Mesh/Velodyne_Mesh_Uber (VR SinglePass).material
