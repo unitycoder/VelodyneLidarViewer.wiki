@@ -20,3 +20,6 @@ Or, in Velodyne_DX11_Uber or Velodyne_Mesh_Uber-material, enable DistanceFilter,
 
 Your file is deprecated old format (probably really old file from 2014/2015 or so)
 Use files from the actual device, it has new format, compared to those old files.
+
+### URP Issues
+- https://github.com/unitycoder/VelodyneLidarViewer/wiki/URP#troubleshooting
